@@ -11,6 +11,8 @@ name as the area prefix.
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-23
+
 ### Added
 
 - **binding-docs:** Add a skill for root `VISION.md`, `ARCHITECTURE.md` (matklad convention plus priorities and invariants) and `GLOSSARY.yaml` (DDD-inspired ubiquitous language) in OpenSpec projects, with templates; binding facts change only through an OpenSpec change (1.0.0)
