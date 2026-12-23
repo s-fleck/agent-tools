@@ -20,6 +20,12 @@ name as the area prefix.
 - **binding-docs:** Shorten each template's header to one notice (what is binding, that changes need an approved OpenSpec change, that collisions stop) and move ARCHITECTURE's pointers to the other docs onto their own line; the change procedure stays in the skill (1.1.0)
 - **github-issue:** Add a `--compact` flag so long JSON list responses print on one line instead of indented (9.1.0)
 - **postmortem:** Trigger on a changed binding fact instead of any binding-doc edit, route rule changes to their owner, and drop the `Status:` exemption and docs-map listing for the registry (2.0.0)
+- **r-package-development:** Allow `expect_error()` and `expect_warning()` with `class =` or `regexp =`; keep `expect_snapshot(error = TRUE)` for messages whose full wording or layout matters (2.0.0)
+- **r-package-style-guide:** Use `function(x) { ... }` for multi-line anonymous functions, matching `r-package-development`, and drop the incident anecdotes from two rules (4.0.0)
+
+### Fixed
+
+- **r-roxygen:** Stop contradicting the `@importFrom` rule in an example, and state R6 handling for any package instead of one (1.0.1)
 
 ## [0.4.0] - 2026-10-29
 
