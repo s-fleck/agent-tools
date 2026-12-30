@@ -11,6 +11,10 @@ name as the area prefix.
 
 ## [Unreleased]
 
+### Changed
+
+- **r-package-development:** Treat the built pkgdown site and `man/*.Rd` as build artifacts: change the source and regenerate, and leave the site out of reading, searches and diff review (2.1.0)
+
 ## [0.5.0] - 2026-12-23
 
 ### Added
