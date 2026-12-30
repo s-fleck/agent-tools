@@ -3,7 +3,7 @@ name: r-package-development
 description: R package development with devtools, testthat, and roxygen2. Use when the user is working on an R package, running tests, writing documentation, or building package infrastructure.
 metadata:
   author: "Simon P. Couch (@simonpcouch), Stefan Fleck"
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # R Package Development
@@ -44,6 +44,14 @@ metadata:
 - Wrap roxygen comments at 80 characters.
 - Do not add roxygen documentation to internal functions.
 - Run `devtools::document()` after every roxygen2 change.
+
+## Generated files
+
+The built pkgdown site (its HTML, `search.json`, `sitemap.xml`; `docs/` unless `_pkgdown.yml` or a build script sets another destination) and `man/*.Rd` are build artifacts, like compiled code.
+
+- Change the source (roxygen comments, `NEWS.md`, `README`, vignettes, `_pkgdown.yml`) and regenerate with `devtools::document()` or the project's site build. Never edit the output by hand.
+- Leave the built site out of reading, searches and diff review, e.g. `git diff -- . ':(exclude)docs'`. Judge a site build by its exit status and log.
+- If the project commits the built site, stage it as a whole, without reviewing its contents.
 
 ## pkgdown documentation
 
